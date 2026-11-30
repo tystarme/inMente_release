@@ -2,14 +2,26 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.0.0
+## 최신 버전 · 3.1.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.0.0/inMente-Setup-3.0.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.0.0/inMente-3.0.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-Setup-3.1.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-3.1.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.1.0:START -->
+### inMente 3.1.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-Setup-3.1.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-3.1.0.apk)
+
+- **주간 보고에 댓글 · 교수님 코멘트 칸이 생겼어요** — 보고를 펼치면 본문 아래에 [댓글]과 [교수님 코멘트]가 따로 있어요. 슬랙 스레드에 댓글을 달듯 글과 사진(그래프 캡처 등)을 하나씩 올려요. 사진은 [사진 더하기]나 붙여 넣기(Ctrl+V)로 넣어요.
+- 올린 댓글 · 코멘트는 고치기 · 복사 · 지우기를 할 수 있고, 지운 뒤 잠깐 [되돌리기]가 떠요. 본문은 그대로이고, 본문 [복사]에는 댓글이 섞이지 않아요.
+- 댓글은 보고와 같은 달 폴더의 comments 폴더에 따로 저장돼 폰과 동기화돼요. 보고를 지우면 그 댓글도 함께 휴지통으로 가요.
+- 분석 탭 갈래에 EIS(임피던스 — Nyquist · Bode · 등가 회로 맞추기 · DRT)를 '준비 중'으로 더했어요.
+<!-- INMENTE_RELEASE:3.1.0:END -->
+
 <!-- INMENTE_RELEASE:3.0.0:START -->
 ### inMente 3.0.0
 
