@@ -2,14 +2,26 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.1.0
+## 최신 버전 · 3.2.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-Setup-3.1.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.1.0/inMente-3.1.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-Setup-3.2.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-3.2.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.2.0:START -->
+### inMente 3.2.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-Setup-3.2.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-3.2.0.apk)
+
+- **분석 탭에 Cycling이 생겼어요** — 충방전 기록(WonATech .wrd를 그대로 · BioLogic EC-Lab에서 글로 내보낸 파일)을 고르면 사이클별 용량 · 쿨롱 효율 · 전압 곡선 · dQ/dV 그래프와 사이클 요약 표를 만들어요.
+- 사이클은 충전 · 방전 흐름으로 나눠요(사이클 번호가 비어 있는 파일도 돼요). 끝 전압이 바뀌는 특별한 측정도 볼 수 있게 '충전 · 방전 덩어리' 표(시작 → 끝 전압 · 평균 전류)를 함께 보여요.
+- **활물질 질량** — 실험 기록에서 [분석하기]로 시작하면, 기록의 쓴 샘플에서 계산한 활물질 질량((전극 질량 − 집전체 몫) × 활물질 비율)을 눌러 넣을 수 있어요. 비워 두면 .wrd에 적힌 셀 무게로 mAh/g을 내요.
+- 분석 결과에 그래프를 여러 장 담을 수 있게 됐어요. 사이클 축은 정수 눈금으로, 폰에서도 그래프가 화면 폭에 맞게 그려져요.
+<!-- INMENTE_RELEASE:3.2.0:END -->
+
 <!-- INMENTE_RELEASE:3.1.0:START -->
 ### inMente 3.1.0
 
