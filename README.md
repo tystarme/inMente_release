@@ -2,14 +2,26 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.4.1
+## 최신 버전 · 3.5.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-Setup-3.4.1.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-3.4.1.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-Setup-3.5.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-3.5.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.5.0:START -->
+### inMente 3.5.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-Setup-3.5.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-3.5.0.apk)
+
+- **XRD 표준 패턴과 맞춰 보기** — 새 분석 XRD의 '표준 패턴'에서 결정 구조 파일(CIF)을 고르면, 앱이 측정 파장으로 표준 패턴을 계산해 그래프 아래에 막대로 그려요. CIF는 COD(crystallography.net)에서 무료로 받을 수 있어요.
+- 피크 표에 '표준' 칸이 생겨, 측정 피크마다 어느 상의 어느 면인지 적어요(예: LTO 400 · Cu 111 — 겹친 피크는 둘 다). 표준마다 표준 피크를 측정에서 찾았는지 · 자리 차이(Δ2θ)를 보여 주고, 어느 표준에도 없는 피크는 따로 알려 줘요.
+- 논문 값 같은 피크 목록을 붙여 넣어 표준으로 쓸 수도 있어요(줄마다 '2θ 세기 hkl' — 첫 칸을 d로 바꿀 수 있음). 맞춤 허용(°)으로 얼마나 가까우면 같은 피크로 볼지 정해요.
+- '배경 뺀 패턴 · 피크' 그래프에서 피크 점들이 선으로 이어져 그래프를 가로지르던 것을 고쳤어요 — 이제 점만 찍혀요.
+<!-- INMENTE_RELEASE:3.5.0:END -->
+
 <!-- INMENTE_RELEASE:3.4.1:START -->
 ### inMente 3.4.1
 
