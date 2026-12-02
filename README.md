@@ -2,14 +2,27 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.3.0
+## 최신 버전 · 3.4.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-Setup-3.3.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-3.3.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-Setup-3.4.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-3.4.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.4.0:START -->
+### inMente 3.4.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-Setup-3.4.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-3.4.0.apk)
+
+- **분석 XRD** — 새 분석에서 'XRD'를 고르고 Bruker .raw · .dql 또는 2θ · 세기 두 칸짜리 글 파일을 넣으면, 배경선을 빼고 피크를 찾아 피크 표(2θ · d · 높이 · 상대 세기 · 면적 · FWHM · 결정 크기)를 만들어요.
+- Kα1 · Kα2를 함께 맞춰, 한 피크가 두 개로 세어지지 않아요. 결정 크기는 Scherrer 식으로 내고, 장비 폭을 적으면 그만큼 빼요.
+- 그래프: 원래 패턴과 배경선, 배경 뺀 패턴과 맞춘 곡선 · 피크 점. 파일을 여럿 넣으면 가장 큰 피크를 100으로 맞추고 위로 띄워 겹쳐 보여요.
+- 설정 칸: 관구(비우면 파일에 적힌 값) · Kα2 함께 맞추기 · 2θ 범위 · 피크 문턱 · 장비 폭 · Scherrer K. 범위를 벗어난 값은 빼고 알려 줘요.
+- 분석 도우미에 계산 묶음(numpy · scipy · pybaselines — 모두 BSD 라이선스)이 들어가 설치 파일이 커졌어요. Cycling · 두 칸 그래프는 예전 속도 그대로예요.
+<!-- INMENTE_RELEASE:3.4.0:END -->
+
 <!-- INMENTE_RELEASE:3.3.0:START -->
 ### inMente 3.3.0
 
