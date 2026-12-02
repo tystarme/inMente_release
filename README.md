@@ -2,14 +2,27 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.2.0
+## 최신 버전 · 3.3.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-Setup-3.2.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.2.0/inMente-3.2.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-Setup-3.3.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-3.3.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.3.0:START -->
+### inMente 3.3.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-Setup-3.3.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.3.0/inMente-3.3.0.apk)
+
+- **폰에서 바꾼 상태 · 숫자가 원래대로 돌아가던 것을 고쳤어요** — 폰 저장소는 파일을 고쳐도 '고친 시각'이 바뀌지 않아, 글자 수가 같은 고침(계획 ↔ 진행 중, 2.84 → 2.85 같은 것)을 앱이 안 바뀐 것으로 봤어요. 그래서 화면이 옛 값으로 돌아가고 서버로도 올라가지 않았어요. 이제 앱이 쓴 파일은 바뀐 것으로 알아보고, 쓴 뒤 고친 시각도 직접 찍어요. 업데이트 뒤 첫 동기화 때 폰 파일을 한 번 모두 다시 읽어, 그동안 올라가지 못한 고침도 올려요.
+- 위젯에서 할 일을 체크할 때도 고친 시각을 찍어, 앱이 그 체크를 놓치지 않아요.
+- **Cycling 단계 나누기** — 충방전 파일을 장비가 한 일의 차례(휴지 · 정전류 · 정전압 · 전류가 바뀌는 곳)로 나눈 '단계' 표와 '시간에 따른 전압' 그래프가 생겼어요.
+- **AI로 단계 짝짓기** — 측정 순서(표를 붙여 넣거나 실험 기록 본문에서 가져오기)를 적고 누르면, AI가 단계마다 측정 순서 이름을 붙이고 Q_pre 같은 이름 붙은 양을 단계 묶음으로 제안해요. 측정 순서와 안 맞는 곳도 알려 줘요. 고친 뒤 [이대로 다시 계산]하면 그 묶음으로 용량을 다시 세요(AI는 묶는 법만, 계산은 앱이). 사이클 번호가 없거나 반복 측정이 아니어도 쓸 수 있어요.
+- **AI 요약** — 결과 표의 숫자로 짧은 요약을 써 주고, 고쳐서 결과 파일에 함께 저장해요. AI에게는 단계표 · 결과 표 · 적은 측정 순서만 보내요(측정 원본은 보내지 않아요).
+<!-- INMENTE_RELEASE:3.3.0:END -->
+
 <!-- INMENTE_RELEASE:3.2.0:START -->
 ### inMente 3.2.0
 
