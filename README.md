@@ -2,14 +2,24 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.4.0
+## 최신 버전 · 3.4.1
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-Setup-3.4.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.0/inMente-3.4.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-Setup-3.4.1.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-3.4.1.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.4.1:START -->
+### inMente 3.4.1
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-Setup-3.4.1.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.4.1/inMente-3.4.1.apk)
+
+- **XRD 분석이 '모르는 분석이에요: xrd'로 멈추던 것을 고쳤어요** — 앱이 분석을 넘기기 전에 확인하는 목록에 XRD가 빠져 있었어요. 이제 XRD를 고르고 [분석하기]를 누르면 피크 표와 그래프가 나와요.
+- 화면 · 앱 · 분석 도우미의 분석 갈래 목록이 서로 어긋나면 시험에서 바로 걸리게 했어요.
+<!-- INMENTE_RELEASE:3.4.1:END -->
+
 <!-- INMENTE_RELEASE:3.4.0:START -->
 ### inMente 3.4.0
 
