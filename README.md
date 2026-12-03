@@ -2,14 +2,28 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.5.0
+## 최신 버전 · 3.6.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-Setup-3.5.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.5.0/inMente-3.5.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-Setup-3.6.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-3.6.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.6.0:START -->
+### inMente 3.6.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-Setup-3.6.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-3.6.0.apk)
+
+- **XRD 정련(GSAS-II)** — 새 분석에 'XRD 정련' 갈래가 생겼어요. 측정 파일 하나와 상마다 결정 구조 파일(CIF, 4개까지)을 고르면, 따로 설치한 GSAS-II로 Rietveld 정련을 해서 격자 상수 · 상 무게 비율 · Rwp · GOF를 알려 줘요. GSAS-II는 앱에 들어 있지 않아요 — 처음 한 번 설치한 GSAS-II 폴더를 골라 주세요(설치 방법 문서 docs/source/inMente_GSAS-II_Windows_install.md).
+- 정련은 배경 · 눈금 → 격자 · 시료 높이 → 상 비율 → (켠 상만) 결정 쏠림 → 피크 폭 · 모양 순서로 차례차례 해요. '정련 단계' 표에서 단계마다 Rwp가 얼마나 내려갔는지 볼 수 있어요.
+- 결과 그래프에 측정 점 · 계산선 · 배경 · 차이(아래쪽) · 상마다 반사 자리 막대가 그려져요. 격자 상수는 8.3530(10) Å처럼 불확도를 괄호로 적어요.
+- 압연 구리 호일처럼 결정이 한쪽으로 쏠린 상은 '결정 쏠림 보정'을 켜면 피크 세기를 맞춰 줘요. 범위 안 반사가 적은 상에 켜면 무게 비율을 믿기 어렵다고 알려 줘요.
+- 장비 파라미터 파일(.instprm)을 고르면 결정 크기 · 미세 변형도 정련해요. 없으면 피크 폭을 직접 맞춰요.
+- 점이 아주 많은 그래프(측정 점 수천 개)에서 점이 선을 가리지 않게 작게 · 선 아래에 그려요.
+<!-- INMENTE_RELEASE:3.6.0:END -->
+
 <!-- INMENTE_RELEASE:3.5.0:START -->
 ### inMente 3.5.0
 
