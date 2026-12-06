@@ -2,14 +2,26 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.6.0
+## 최신 버전 · 3.7.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-Setup-3.6.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.6.0/inMente-3.6.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-Setup-3.7.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-3.7.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.7.0:START -->
+### inMente 3.7.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-Setup-3.7.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-3.7.0.apk)
+
+- **결과 그래프를 측정 파일 하나씩** — 측정 파일을 여럿 넣어 분석한 결과는 그래프 위 '측정 파일' 단추로 하나를 고르면 그 파일만(배경선 · 맞춘 곡선까지) 보여요. '겹쳐 보기' 그래프는 그대로예요.
+- **저장한 분석 결과 고치기** — 제목을 눌러 바꾸고, 이은 실험 기록을 바꾸거나 끊고, '메모' · 'AI 요약' 칸을 고칠 수 있어요(폰에서도). PC에서는 [설정 고쳐 다시 분석]으로 지난 설정 · 파일이 채워진 분석 화면을 열어 같은 결과에 덮어 저장해요.
+- **분석 그래프를 그림으로 저장** — 모든 분석(두 칸 그래프 · Cycling · XRD · XRD 정련)의 그래프마다 [그림으로 저장]이 생겼어요(PC). 흰 바탕 PNG(2400×1600)에 제목 · 범례가 들어가고, 측정 파일을 골랐으면 그 파일만 그려요. 저장한 뒤 [탐색기에서 보기]로 바로 열 수 있어요.
+- 예전(3.4.0 ~ 3.6.0)에 저장한 XRD 결과도 파일이 여럿이면 하나씩 볼 수 있어요. 배경선 · 맞춘 곡선은 다시 분석하면 생겨요.
+<!-- INMENTE_RELEASE:3.7.0:END -->
+
 <!-- INMENTE_RELEASE:3.6.0:START -->
 ### inMente 3.6.0
 
