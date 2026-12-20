@@ -2,14 +2,35 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.7.0
+## 최신 버전 · 3.8.0
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-Setup-3.7.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.7.0/inMente-3.7.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-Setup-3.8.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-3.8.0.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.8.0:START -->
+### inMente 3.8.0
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-Setup-3.8.0.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-3.8.0.apk)
+
+- **Cycling 구간 표시** — '시간에 따른 전압' · '누적 용량에 따른 전압' 그래프 위에 이름 붙인 양마다 어느 구간인지 ↔ 화살표와 이름을 달아요. 이름 아래 줄에는 그 양의 용량을 적어요. 좁은 화면에서 이름이 겹치면 번호로 줄이고 그래프 아래 번호표에 이름 · 용량을 붙여요. 그림으로 저장해도 같아요.
+- **사이클 범위 표시** — 같은 두 그래프의 가로 눈금 아래에 사이클마다 ↔ 화살표와 번호를 달아요(측정 파일이 하나일 때). 사이클이 많아 번호가 겹치면 1, 5, 10 …처럼 건너뛰어 적어요.
+- **누적 용량에 따른 전압 그래프** — 측정 처음부터 충전량과 방전량을 계속 더한 용량을 가로축으로 그려요.
+- **볼 사이클 고르기** — 전압 곡선 · dQ/dV 그래프 위 '사이클' 번호 단추로 보고 싶은 사이클만 켜고 끌 수 있어요([처음 · 둘째 · 끝] · [모두] · [모두 끄기]). 사이클을 모두 담아요(50개가 넘으면 고르게 50개까지).
+- **이름 붙인 양 곡선은 따로** — 같은 구간의 사이클 곡선을 덮어 범례에만 보이던 일이 없도록, 이름 붙인 양의 전압 곡선 · dQ/dV는 따로 그래프로 그려요.
+- **분석 목록 갈래별로 보기 · 여러 개 고르기** — 목록 위 [Cycling] · [XRD] … 단추로 그 갈래만 봐요. [여러 개 고르기]로 골라 [비교](같은 갈래 그래프를 겹쳐 · Cycling은 이름 붙인 양 표를 나란히) · [기록에 잇기] · [휴지통으로]를 한꺼번에 할 수 있어요(폰에서도).
+- **저장한 분석 결과에서 바로 AI 요약 쓰기** — 측정 파일을 다시 고르지 않고 [AI 요약 쓰기]를 누르면 돼요(PC · 모든 분석). 마음에 안 들면 [앞 요약으로 되돌리기]로 되돌려요.
+- **AI에게 자료 함께 주기** — 이은 실험 기록을 기본으로 참고하고(끌 수 있어요), 'AI에게 바라는 것'을 직접 적고, 참고 자료(글 파일 · PDF)를 5개까지 붙일 수 있어요. 단계 짝짓기와 요약이 함께 써요. 붙인 자료는 저장하지 않아요.
+- **저장한 단계 짝짓기 고치기** — [설정 고쳐 다시 분석]을 누르면 바로 계산하고(XRD 정련은 빼고), [짝짓기 고치기]로 저장한 짝짓기를 이어서 고쳐요. AI 없이 [직접 짝짓기]도 돼요. 짝짓기가 없어 구간 ↔이 안 나오는 결과에는 까닭과 [단계 짝짓기] 단추가 보여요.
+- 고른 측정 파일을 이 PC가 기억해서, 앱을 다시 켜도 다시 고르지 않아도 돼요. 이 PC에서 처음 여는 파일이면 그 파일이 채워진 창이 열리고, [열기]만 누르면 이어서 계산해요.
+- **장비 예약 [로그인 지우기]** — 예약 웹판이 읽기 전용으로만 보이는 등 꼬였을 때, 일정 → [장비 예약] → [예약하기(웹판)] 위 [로그인 지우기]로 이 PC에 남은 예약 웹판의 로그인 · 쿠키를 지우고 다시 로그인할 수 있어요(PC).
+- 고침: 다시 분석할 때 같은 측정 파일을 다시 고르면 저장한 짝짓기와 AI 요약이 지워지던 문제.
+- 예전에 저장한 Cycling 결과는 [설정 고쳐 다시 분석]을 한 번 하면 구간 표시 · 사이클 범위 · 누적 용량 그래프 · 모든 사이클이 생겨요.
+<!-- INMENTE_RELEASE:3.8.0:END -->
+
 <!-- INMENTE_RELEASE:3.7.0:START -->
 ### inMente 3.7.0
 
