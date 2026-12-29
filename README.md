@@ -2,14 +2,31 @@
 
 논문 · 일정 · 실험 · 행정을 한곳에서 관리하는 연구용 앱 inMente 의 배포 저장소입니다.
 
-## 최신 버전 · 3.8.0
+## 최신 버전 · 3.8.1
 
-- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-Setup-3.8.0.exe)
-- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.8.0/inMente-3.8.0.apk)
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.8.1/inMente-Setup-3.8.1.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.8.1/inMente-3.8.1.apk)
 
 ## 릴리스 기록
 
 <!-- INMENTE_RELEASES_START -->
+<!-- INMENTE_RELEASE:3.8.1:START -->
+### inMente 3.8.1
+
+- [Windows Setup](https://github.com/tystarme/inMente_release/releases/download/v3.8.1/inMente-Setup-3.8.1.exe)
+- [Android APK](https://github.com/tystarme/inMente_release/releases/download/v3.8.1/inMente-3.8.1.apk)
+
+- **샘플을 분류별로 고르기** — 실험 기록의 '쓴 샘플'에 분류(배치) 칸이 생겼어요. 분류를 고르면 [샘플 더하기]에 그 배치의 샘플만 나와요. '모두'를 고르면 전처럼 한 목록에 나와요.
+- **샘플을 한눈에** — [샘플 더하기]를 누르면 샘플 번호가 모두 펼쳐져요. 눌러서 여러 개를 이어서 넣고, 다시 누르면 빠져요. 넣은 샘플 표도 안에서 굴리지 않고 다 보여요.
+- **[칸 더하기]를 맨 위로** — 실험 기록의 입력 칸 맨 위에서 바로 칸을 더해요. 더하면 새 칸으로 내려가 바로 적을 수 있어요.
+- **날짜 범위로 보기** — 실험 기록(목록 · Workflow) · 샘플 · 분석 · 기록 표에서 기간을 골라 봐요. 최근 1주 · 1달 · 3달 · 6달 · 1년, 또는 [직접 고르기]로 첫날과 끝날을 정해요. 폰의 실험 기록 목록에서는 [거르기] 안에 있어요.
+- **Workflow에서 골라서 보관** — [골라서 보관]을 누르고 카드 둘레로 선을 그리면 그 안의 카드만 묶여요. 카드를 눌러 하나씩 넣고 뺄 수도 있어요. 전처럼 판의 카드를 전부 담으려면 [모두 보관]을 눌러요. 가운데 기록만 보관해도 앞 기록에서 보관본 카드로 화살표가 이어져요.
+- **분석은 실험 기록 먼저** — 분석 탭에 분석 결과가 있는 실험 기록이 먼저 나오고, 누르면 그 기록의 분석 결과들이 나와요. 기록에 잇지 않은 결과는 맨 끝 '기록 없음'에 모여요. 첫 화면의 [여러 개 고르기]는 결과를 모두 펼쳐서, 다른 기록의 결과끼리도 비교할 수 있어요.
+- 고침: 폰에서 할 일을 합치라고 자꾸 묻던 문제. 이제 양쪽에서 고친 할 일은 저절로 합쳐지고, 같은 할 일의 날짜 · 시각 · 메모 · 장소를 서로 다르게 고쳤을 때만 그 할 일만 물어요.
+- 고침: 실험 기록의 변수 표 · 사진 설명 · 제목에 예전에 적었거나 붙여 넣은 `<->` · `->`가 화살표로 보이지 않던 문제.
+- 고침: 실험 기록에서 분석 결과로 건너간 뒤 뒤로 가면, 바로 앞 화면이 아니라 처음 건너간 결과가 다시 열리던 문제.
+<!-- INMENTE_RELEASE:3.8.1:END -->
+
 <!-- INMENTE_RELEASE:3.8.0:START -->
 ### inMente 3.8.0
 
